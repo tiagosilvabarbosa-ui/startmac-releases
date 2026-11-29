@@ -25,6 +25,9 @@ A barra de tarefas, o Menu Iniciar, o Explorador de Arquivos, o Gerenciador de T
 | <img src="img/area-transferencia.jpg" alt="Histórico da área de transferência"> | **Win + V e emojis** (histórico Pro, emojis grátis)<br>Histórico do que você copiou, com itens fixados; emojis, kaomoji e símbolos. |
 | <img src="img/snap-layouts.jpg" alt="Snap"> | **Snap de janelas** (metades grátis, layouts Pro)<br>Bordas, ⌃⌥ + setas, layouts no botão verde e assistente de encaixe. |
 
+**Também no Pro:** teclado estilo Windows (Ctrl+C/V/Z…, Home/End, Alt+F4 e Ctrl+Alt+Del) e **Visão de Tarefas com áreas de trabalho** (⌃⌥ Tab).
+**Para todos:** atualizações automáticas a partir da versão 0.16.0.
+
 ## Grátis e Pro
 - **14 dias com tudo liberado** ao instalar.
 - Depois, a **versão Grátis** continua: barra de tarefas, Menu Iniciar, ⌥ Tab, Configurações rápidas, metades da tela e emojis.
